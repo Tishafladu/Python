@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BookMyShow Clone</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #e50914;
+  padding: 15px 30px;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.search {
+  display: flex;
+  flex: 1;
+  margin: 0 20px;
+}
+
+.search input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  outline: none;
+}
+
+.location {
+  font-size: 14px;
+}
+
+
+.big-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+  margin: 20px 30px;
+  border-radius: 15px;
+  background: linear-gradient(to right, #1a2a6c, #0f3b9d);
+  color: white;
+}
+
+.banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.banner-text h1 {
+  font-size: 40px;
+}
+
+.banner-text p {
+  font-size: 16px;
+}
+
+.banner-text button {
+  width: 140px;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background: orange;
+  color: white;
+  cursor: pointer;
+}
+
+.banner-image {
+  display: flex;
+  align-items: center;
+}
+
+.banner-image img {
+  width: 180px;
+}
+
+
+.section {
+  padding: 20px 40px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.section-header span {
+  color: red;
+  cursor: pointer;
+}
+
+
+.movie-row {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.rating {
+  background: black;
+  color: white;
+  padding: 5px;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.title {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.genre {
+  font-size: 12px;
+  color: gray;
+}
+
+
+.promoted {
+  position: absolute;
+  background: red;
+  color: white;
+  font-size: 10px;
+  padding: 3px 6px;
+  border-radius: 3px;
+  top: 10px;
+  right: 10px;
+}
+
+.img-wrapper {
+  position: relative;
+  display: flex;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="header">
+  <div class="logo">BookMyShow</div>
+
+  <div class="search">
+    <input type="text" placeholder="Search for movies, events...">
+  </div>
+
+  <div class="location">Vadodara</div>
+</div>
+
+
+<div class="big-banner">
+
+  <div class="banner-text">
+    <h1>Flat 5% Cashback</h1>
+    <p>Get extra cashback of ₹100 on your first BookMyShow payment.</p>
+    <button>Apply now</button>
+  </div>
+
+  <div class="banner-image">
+    <img src="https://via.placeholder.com/200x300">
+  </div>
+
+</div>
+
+
+<div class="section">
+
+  <div class="section-header">
+    <h2>Recommended Movies</h2>
+    <span>See All</span>
+  </div>
+
+  <div class="movie-row">
+
+    
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/hai-jawani-toh-ishq-hona-hai-et00447266-1780328061.jpg">
+        <div class="promoted">PROMOTED</div>
+      </div>
+      <div class="rating">👍 67.9K Likes</div>
+      <div class="title">Hai Jawani Toh Ishq Hona Hai</div>
+      <div class="genre">Comedy/Romantic</div>
+    </div>
+
+    
+    <div class="card">
+      <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/deool-band-2-et00496810-1777100040.jpg">
+      <div class="rating">⭐ 9.4/10 30.8K Votes</div>
+      <div class="title">Deool Band 2</div>
+      <div class="genre">Comedy/Drama</div>
+    </div>
+
+    
+    <div class="card">
+      <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/obsession-et00480914-1773303630.jpg">
+      <div class="rating">⭐ 9/10 10.6K Votes</div>
+      <div class="title">Obsession</div>
+      <div class="genre">Horror/Thriller</div>
+    </div>
+
+    
+    <div class="card">
+      <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/chand-mera-dil-et00484700-1778492742.jpg">
+      <div class="rating">⭐ 8.2/10 13.1K Votes</div>
+      <div class="title">Chand Mera Dil</div>
+      <div class="genre">Drama/Romantic</div>
+    </div>
+
+    
+    <div class="card">
+      <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/pati-patni-aur-woh-do-et00485890-1777898323.jpg">
+      <div class="rating">⭐ 8.4/10 19.1K Votes</div>
+      <div class="title">Pati Patni Aur Woh</div>
+      <div class="genre">Comedy/Romantic</div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
