@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Profile UI</title>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#e6e6e6;
+  font-family:Arial, sans-serif;
+}
+
+/* Container */
+.container{
+  width:320px;
+  background:#fff;
+  border-radius:25px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Top gradient */
+.top{
+  height:140px;
+  background:linear-gradient(135deg,#4a6cf7,#5b8df9);
+}
+
+/* Profile */
+.profile{
+  display:flex;
+  justify-content:center;
+  margin-top:-60px;
+}
+
+.profile img{
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  border:5px solid #fff;
+  object-fit:cover;
+}
+
+/* Content */
+.content{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:20px;
+}
+
+h2{
+  margin:10px 0 5px;
+}
+
+.role{
+  color:#666;
+  font-size:14px;
+}
+
+/* Social icons */
+.social{
+  display:flex;
+  gap:15px;
+  margin:15px 0;
+}
+
+.social div{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+  font-size:16px;
+}
+
+/* Colors */
+.fb{ background:#3b5998; }
+.tw{ background:#1da1f2; }
+.ig{ background:#e1306c; }
+.yt{ background:#ff0000; }
+
+/* Buttons */
+.buttons{
+  display:flex;
+  gap:15px;
+  width:100%;
+  margin:15px 0;
+}
+
+.buttons button{
+  flex:1;
+  padding:12px;
+  border:none;
+  border-radius:25px;
+  background:linear-gradient(135deg,#4a6cf7,#5b8df9);
+  color:#fff;
+  font-size:15px;
+  cursor:pointer;
+}
+
+/* Stats */
+.stats{
+  display:flex;
+  justify-content:space-between;
+  width:100%;
+  margin-top:10px;
+  color:#555;
+  font-size:14px;
+}
+
+.stats div{
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="top"></div>
+
+  <div class="profile">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/035/624/104/small_2x/user-profile-person-icon-in-flat-isolated-in-suitable-for-social-media-man-profiles-screensavers-depicting-male-face-silhouettes-for-apps-website-vector.jpg">
+  </div>
+
+  <div class="content">
+    <h2>CodingLab</h2>
+    <p class="role">YouTuber & Blogger</p>
+
+    <div class="social">
+      <div class="fb"><i class="fab fa-facebook-f"></i></div>
+      <div class="tw"><i class="fab fa-twitter"></i></div>
+      <div class="ig"><i class="fab fa-instagram"></i></div>
+      <div class="yt"><i class="fab fa-youtube"></i></div>
+    </div>
+
+    <div class="buttons">
+      <button>Subscribe</button>
+      <button>Message</button>
+    </div>
+
+    <div class="stats">
+      <div><i class="far fa-heart"></i> 60.4k</div>
+      <div><i class="far fa-comment"></i> 20k</div>
+      <div><i class="fas fa-share"></i> 12.4k</div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
